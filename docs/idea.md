@@ -1,0 +1,10 @@
+1. Name of the app: Kufreke
+
+2. Who the app is for: Kufreke is an app meant for busy Nigerian workers, students, and professionals who have a busy schedule and need a very clean, smooth, and easy way to track their schedules, programs, and rosters, such that they do not miss a single date without realizing they were on the schedule or discover they are on a roster later. For students, this might mean discovering an assignment is due very late instead of being reminded upfront. Kufreke helps remind people of things they might forget.
+
+3. The problem Kufreke solves and how people deal with that problem: Today, people deal with the problem by waiting for rosters, timetables, and schedules to be out; then they extract the dates on which they appear on the schedules and rosters, and then set calendar reminders on these dates manually.
+Kufreke solves that problem by allowing the person to upload the schedules, and it extracts the name of the person and creates a calendar schedule for them without them worrying about the manual work of doing it—especially if they have a very busy month where their name appears on the schedule almost all the time and in many schedules. For example, a person's name might appear many times on different schedule or roster types. Kufreke allows them to upload the schedules, and then they get mapped onto their Google Calendars as reminders.
+
+4. One sensitive feature the app has: One sensitive feature it has is AI OCR technology, where it can read the names of the users on the uploaded programs, schedules, and rosters, and then use that name and the assignment they have to do to create a reminder that goes into Google Calendar.
+
+5. One platform I would be launching on first: I think I want to launch on the web first since it's quite easier and faster to interact with. This is best because many people would rather interact with a working web app than go download a mobile app, since it's easier and faster.
